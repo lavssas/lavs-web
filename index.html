@@ -258,6 +258,35 @@
     .team-card { flex-direction: column; align-items: center; text-align: center; }
     .location-card { flex-direction: column; align-items: flex-start; }
   }
+
+  /* APP FAMILIAS */
+  .fam-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; align-items: center; }
+  .fam-lead { color: var(--text-dim); font-size: 17px; margin: 0 0 18px; }
+  .fam-lista { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 12px; }
+  .fam-lista li { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 12px 16px; color: var(--text-dim); font-size: 14.5px; }
+  .fam-lista li b { display: block; color: var(--text); font-size: 15px; margin-bottom: 2px; }
+  .fam-botones { display: flex; gap: 12px; flex-wrap: wrap; }
+  .fam-nota { color: var(--text-dim); font-size: 13px; margin-top: 14px; }
+  .fam-nota b { color: var(--text); }
+  .fam-telefono { justify-self: center; width: 250px; border-radius: 34px; padding: 12px; background: #1b2431; border: 1px solid var(--card-border); box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+  .fam-pantalla { background: #fff; color: #0f172a; border-radius: 24px; padding: 18px 16px 20px; font-size: 12.5px; }
+  .fam-logo { font-weight: 800; letter-spacing: 4px; font-size: 20px; line-height: 1; margin-bottom: 14px; }
+  .fam-logo em { font-style: normal; color: #0f3fa8; }
+  .fam-logo small { display: block; font-size: 8px; letter-spacing: 2.5px; color: #64748b; font-weight: 600; margin-top: 4px; }
+  .fam-saldo { background: #0f3fa8; color: #fff; border-radius: 16px; padding: 14px; margin-bottom: 12px; font-size: 11.5px; }
+  .fam-saldo strong { display: block; font-size: 24px; margin: 4px 0 10px; }
+  .fam-barra { display: flex; height: 8px; border-radius: 8px; background: rgba(255,255,255,.25); overflow: hidden; }
+  .fam-barra i { display: block; background: #8fb1f5; }
+  .fam-barra i.g { background: #0a1f4d; }
+  .fam-ley { display: flex; gap: 12px; margin-top: 8px; font-size: 10.5px; }
+  .fam-ley i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #8fb1f5; margin-right: 4px; }
+  .fam-ley i.g { background: #0a1f4d; }
+  .fam-fila { display: flex; justify-content: space-between; padding: 9px 2px; border-bottom: 1px solid #e2e8f0; }
+  .fam-fila:last-child { border-bottom: 0; }
+  .fam-video { justify-self: center; text-align: center; }
+  .fam-video video { display: block; width: 280px; aspect-ratio: 9 / 16; border-radius: 28px; border: 8px solid #1b2431; background: #0A0F16; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+  .fam-video p { color: var(--text-dim); font-size: 13px; margin: 10px 0 0; }
+  @media (max-width: 800px) { .fam-grid { grid-template-columns: 1fr; } .fam-video video { width: 250px; } }
 </style>
 </head>
 <body>
@@ -274,6 +303,7 @@
           <a href="#quienes-somos"><span class="t-es">Quiénes somos</span><span class="t-en">About us</span></a>
           <a href="#funciones"><span class="t-es">Funciones</span><span class="t-en">Services</span></a>
           <a href="#video">Video</a>
+          <a href="/familias/"><span class="t-es">App Familias</span><span class="t-en">Family App</span></a>
           <a href="#por-que"><span class="t-es">Por qué LAVS</span><span class="t-en">Why LAVS</span></a>
           <a href="#contacto" class="btn btn-primary"><span class="t-es">Contactar</span><span class="t-en">Contact</span></a>
         </div>
@@ -478,7 +508,39 @@
     </div>
   </section>
 
-  <section class="section" id="ubicacion">
+  <section class="section" id="familias">
+    <div class="wrap">
+      <div class="section-eyebrow"><span class="t-es">Responsabilidad social empresaria</span><span class="t-en">Corporate social responsibility</span></div>
+      <div class="fam-grid">
+        <div class="fam-texto">
+          <h2>LAVS Familias Fueguinas</h2>
+          <p class="fam-lead">
+            <span class="t-es">Un espacio de responsabilidad social empresaria de LAVS para la comunidad fueguina. Lo que hacemos todos los días con las PyMEs (ordenar números, controlar gastos y decidir con información) lo llevamos a las familias de Tierra del Fuego, con una app gratuita para ordenar los gastos de la casa y saber cuánto queda en el mes.</span>
+            <span class="t-en">A corporate social responsibility initiative from LAVS for the Tierra del Fuego community. What we do every day with small businesses (organizing numbers, controlling expenses and deciding with information) we now bring to local families, with a free app to organize household expenses and know how much is left each month.</span>
+          </p>
+          <ul class="fam-lista">
+            <li><b><span class="t-es">Cuánto te queda</span><span class="t-en">What's left</span></b><span class="t-es">Ingresos, gastos fijos y gastos del mes en una sola pantalla.</span><span class="t-en">Income, fixed costs and monthly spending on one screen.</span></li>
+            <li><b><span class="t-es">Gastos fijos</span><span class="t-en">Fixed costs</span></b><span class="t-es">Alquiler, cuotas y servicios se cargan una vez y se descuentan solos.</span><span class="t-en">Rent, installments and utilities are entered once and deducted automatically.</span></li>
+            <li><b><span class="t-es">Comparación</span><span class="t-en">Comparison</span></b><span class="t-es">Mirá cómo te fue contra el mes anterior y contra el año pasado.</span><span class="t-en">See how you did versus last month and last year.</span></li>
+            <li><b><span class="t-es">Segura y privada</span><span class="t-en">Safe and private</span></b><span class="t-es">Entrás con usuario y contraseña, sin vincular tu mail. LAVS nunca te pide tu contraseña.</span><span class="t-en">Sign in with a username and password, no email linked. LAVS will never ask for your password.</span></li>
+          </ul>
+          <div class="fam-botones">
+            <a class="btn btn-primary" href="https://familiar.lavspyme.com" target="_blank" rel="noopener"><span class="t-es">Entrar a la app</span><span class="t-en">Open the app</span></a>
+            <a class="btn btn-ghost" href="/familias/"><span class="t-es">Conocé más</span><span class="t-en">Learn more</span></a>
+          </div>
+          <p class="fam-nota"><span class="t-es"><b>Es gratuita y sin publicidad</b>: es nuestro aporte a la comunidad fueguina. Se usa desde el navegador y se puede instalar en el celular o en la computadora. Entrá siempre desde <b>familiar.lavspyme.com</b>.</span><span class="t-en"><b>Free and ad-free</b>: our contribution to the Tierra del Fuego community. Works in your browser and can be installed on your phone or computer. Always sign in at <b>familiar.lavspyme.com</b>.</span></p>
+        </div>
+        <div class="fam-video">
+          <video src="/lavs-familias-fueguinas.mp4" poster="/familias-poster.jpg" controls playsinline preload="none"></video>
+          <p><span class="t-es">Mirá el video (17 s, con música)</span><span class="t-en">Watch the video (17 s, with music)</span></p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  
+<section class="section" id="ubicacion">
     <div class="wrap">
       <div class="section-eyebrow"><span class="t-es">Dónde estamos</span><span class="t-en">Where we are</span></div>
       <h2>Ushuaia, Tierra del Fuego</h2>
